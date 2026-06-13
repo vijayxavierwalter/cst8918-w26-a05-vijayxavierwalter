@@ -24,7 +24,6 @@ provider "cloudinit" {}
 variable "labelPrefix" {
   description = "Prefix used for naming Azure resources"
   type        = string
-  default     = "vijay"
 }
 
 variable "region" {
